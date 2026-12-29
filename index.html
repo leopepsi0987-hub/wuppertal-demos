@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Demo-Entwürfe · Wuppertal</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fbf7f2">
+<style>
+*{margin:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;color:#241a16;background:#fbf7f2;padding-bottom:86px}
+.hero{min-height:86vh;background:linear-gradient(160deg,#3a241c 0%,#241a16 60%,#c99a5b 160%);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:30px 24px}
+.k{font-family:Arial,Helvetica,sans-serif;letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:#c99a5b}
+h1{font-size:clamp(40px,9.5vw,88px);line-height:.95;font-weight:400;margin-top:8px}
+.sub{font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.6;max-width:560px;margin:16px 0 24px;color:#f6ead9}
+.btn{display:inline-block;background:#c99a5b;color:#241a16;padding:15px 26px;border-radius:999px;text-decoration:none;font-weight:700;font-family:Arial,Helvetica,sans-serif}
+section{padding:56px 24px;max-width:1000px;margin:auto}h2{font-size:clamp(30px,5vw,46px);font-weight:400;margin:10px 0 24px}
+.info{font-family:Arial,Helvetica,sans-serif;color:#6f5c50;line-height:1.7;font-size:16px;max-width:620px}
+ul.prices{list-style:none;padding:0;margin:0;max-width:620px;border-top:1px solid #eadfce}
+ul.prices li{display:flex;justify-content:space-between;gap:16px;padding:15px 0;border-bottom:1px solid #eadfce;font-family:Arial,Helvetica,sans-serif;font-size:17px}
+.price{color:#a67c3d;font-weight:700;white-space:nowrap}
+.hrow{display:flex;justify-content:space-between;gap:16px;padding:11px 6px;border-bottom:1px solid #eadfce;font-family:Arial,Helvetica,sans-serif;max-width:520px}
+.hrow.today{background:#f3e5cf;font-weight:700;border-radius:8px}
+.card{background:#fff;border:1px solid #eadfce;border-radius:18px;padding:24px;font-family:Arial,Helvetica,sans-serif;max-width:560px}
+.card a.tel{font-size:26px;font-weight:700;color:#241a16;text-decoration:none;border-bottom:1px solid #c99a5b}
+.card p{color:#6f5c50;font-size:14px;line-height:1.6;margin-top:14px}
+.map{display:block;background:linear-gradient(135deg,#e8dfd2,#c99a5b);border-radius:18px;padding:36px 26px;text-decoration:none;color:#241a16;font-family:Arial,Helvetica,sans-serif;max-width:620px}
+.map .big{font-size:22px;font-weight:700;margin:8px 0 4px}
+footer{background:#241a16;color:#cbb99f;padding:32px 24px;font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.8}
+.demo{color:#8e7f6d}
+.bar{position:fixed;bottom:14px;left:14px;right:14px;background:#241a16;border-radius:999px;padding:8px;display:flex;gap:8px;z-index:5}
+.bar a{flex:1;text-align:center;padding:13px;border-radius:999px;text-decoration:none;font-family:Arial,Helvetica,sans-serif;font-weight:700}
+.call{background:#fff;color:#241a16}.book{background:#c99a5b;color:#241a16}
+.index{padding:40px 24px;font-family:Arial,Helvetica,sans-serif;max-width:900px;margin:auto}
+.index a{display:block;padding:12px 0;border-bottom:1px solid #eadfce;color:#241a16;text-decoration:none}
+</style></head>
+<body><div id="app"></div>
+<script>
+var D=[{"slug":"stephanie-schilla","name":"Friseurmeisterin Stephanie Schilla","trade":"friseur","street":"Fischertal 25","city":"42287 Wuppertal","tel":"0202 2540717","tel2":"+492022540717","mobile":false,"hours":["geschlossen","10:00–17:00","10:00–17:00","10:00–17:00","10:00–17:00","09:30–13:30","geschlossen"],"maps":"Friseurmeisterin Stephanie Schilla, Fischertal 25, 42287 Wuppertal"},{"slug":"haarstudio-angela","name":"Haarstudio Angela","trade":"friseur","street":"Paul-Humburg-Str. 4","city":"42275 Wuppertal","tel":"0202 553583","tel2":"+49202553583","mobile":false,"hours":["geschlossen","09:00–18:00","09:00–18:00","09:00–18:00","09:00–18:00","09:00–14:00","geschlossen"],"maps":"Haarstudio Angela, Paul-Humburg-Straße 4, 42275 Wuppertal"},{"slug":"friseur-studio","name":"Friseur Studio","trade":"friseur","street":"Brändströmstr. 22","city":"42289 Wuppertal","tel":"0157 37104727","tel2":"+4915737104727","mobile":true,"hours":["09:00–19:00","09:00–19:00","09:00–19:00","09:00–19:00","09:00–19:00","09:00–19:00","geschlossen"],"maps":"Friseur Studio, Brändströmstraße 22, 42289 Wuppertal"},{"slug":"salon-mehtap","name":"Salon Mehtap","trade":"friseur","street":"Steinweg 42","city":"42281 Wuppertal","tel":"0202 500962","tel2":"+49202500962","mobile":false,"hours":["geschlossen","10:00–16:00","10:00–16:00","10:00–16:00","10:00–16:00","10:00–15:00","geschlossen"],"maps":"Salon Mehtap, Steinweg 42, 42281 Wuppertal"},{"slug":"kaemmbar-by-k-bang","name":"Kämmbar by K.Bang","trade":"friseur","street":"Schuchardstr. 32","city":"42275 Wuppertal","tel":"0202 94696868","tel2":"+4920294696868","mobile":false,"hours":["geschlossen","geschlossen","09:00–18:00","09:00–18:00","09:00–18:00","09:00–14:00","geschlossen"],"maps":"Kämmbar by K.Bang, Schuchardstraße 32, 42275 Wuppertal"},{"slug":"kurt-jesinghaus","name":"Kurt Jesinghaus","trade":"friseur","street":"Bromberger Str. 22","city":"42283 Wuppertal","tel":"0202 510117","tel2":"+49202510117","mobile":false,"hours":null,"maps":"Kurt Jesinghaus, Bromberger Str. 22, 42283 Wuppertal"},{"slug":"solo-nagel-studio","name":"Solo Nagel Studio","trade":"nagel","street":"Rudolfstr. 147","city":"42285 Wuppertal","tel":"0178 3381595","tel2":"+491783381595","mobile":true,"hours":["09:00–17:00","09:00–17:00","09:00–17:00","09:00–17:00","09:00–17:00","09:00–17:00","geschlossen"],"maps":"Solo Nagel Studio, Rudolfstraße 147, 42285 Wuppertal"},{"slug":"nagelstudio-butterfly","name":"Nagelstudio Butterfly","trade":"nagel","street":"Beckmannshof 1","city":"42275 Wuppertal","tel":"0202 686741","tel2":"+49202686741","mobile":false,"hours":["09:00–17:00","09:00–17:00","09:00–17:00","09:00–17:00","09:00–17:00","09:00–17:00","geschlossen"],"maps":"Nagelstudio Butterfly, Beckmannshof 1, 42275 Wuppertal"},{"slug":"nagelstudio-nail-atelier","name":"Nagelstudio Nail Atelier","trade":"nagel","street":"Oststr. 11","city":"42277 Wuppertal","tel":"0202 2522025","tel2":"+492022522025","mobile":false,"hours":null,"maps":"Nagelstudio Nail Atelier, Oststraße 11, 42277 Wuppertal"},{"slug":"tn-beauty-nagelstudio","name":"TN Beauty Nagelstudio","trade":"nagel","street":"Bleicherstr. 31","city":"42283 Wuppertal","tel":"0202 7698046","tel2":"+492027698046","mobile":false,"hours":["09:30–18:00","09:30–18:00","09:30–18:00","09:30–18:00","09:30–18:00","09:30–17:00","geschlossen"],"maps":"TN Beauty Nagelstudio, Bleicherstraße 31, 42283 Wuppertal"},{"slug":"nagelstudio-top-nails","name":"Nagelstudio Top Nails","trade":"nagel","street":"Kolpingstr. 17","city":"42103 Wuppertal","tel":"0202 9463029","tel2":"+492029463029","mobile":false,"hours":null,"maps":"Nagelstudio Top Nails, Kolpingstraße 17, 42103 Wuppertal"},{"slug":"nagelstudio-uelwer","name":"Nagelstudio Uelwer","trade":"nagel","street":"Graf-Adolf-Str. 108","city":"42119 Wuppertal","tel":"0202 4303785","tel2":"+492024303785","mobile":false,"hours":null,"maps":"Nagelstudio Uelwer, Graf-Adolf-Straße 108, 42119 Wuppertal"},{"slug":"saigon-nails","name":"Saigon Nails","trade":"nagel","street":"Werth 65","city":"42275 Wuppertal","tel":"0202 69855172","tel2":"+4920269855172","mobile":false,"hours":["10:00–19:00","10:00–19:00","10:00–19:00","10:00–19:00","10:00–19:00","10:00–18:00","geschlossen"],"maps":"Saigon Nails, Werth 65, 42275 Wuppertal"},{"slug":"dunda-nails","name":"D&A Nails","trade":"nagel","street":"Bendahler Str. 27","city":"42285 Wuppertal","tel":"0202 29997294","tel2":"+4920229997294","mobile":false,"hours":null,"maps":"D&A Nails, Bendahler Str. 27, 42285 Wuppertal"},{"slug":"malerbetrieb-stefan-alberding","name":"Malerbetrieb Stefan Alberding","trade":"maler","street":"Wachtelstr. 5","city":"42281 Wuppertal","tel":"0202 6989974","tel2":"+492026989974","mobile":false,"hours":["08:00–17:00","08:00–17:00","08:00–17:00","geschlossen","geschlossen","geschlossen","geschlossen"],"maps":"Malerbetrieb Stefan Alberding, Wachtelstraße 5, 42281 Wuppertal"},{"slug":"malerbetrieb-artur-bonk","name":"Malerbetrieb Artur Bonk","trade":"maler","street":"Henselweg 39","city":"42115 Wuppertal","tel":"0162 2008135","tel2":"+491622008135","mobile":true,"hours":["08:00–18:00","08:00–18:00","08:00–18:00","08:00–18:00","08:00–18:00","08:00–13:00","geschlossen"],"maps":"Malerbetrieb Artur Bonk, Henselweg 39, 42115 Wuppertal"},{"slug":"d-nerstation-wuppertal","name":"Dönerstation Wuppertal","trade":"imbiss","street":"Berliner Pl. 15","city":"42277 Wuppertal","tel":"0211 36801055","tel2":"+4921136801055","mobile":false,"hours":["11:00–24:00","11:00–24:00","11:00–24:00","11:00–24:00","11:00–24:00","11:00–24:00","14:00–24:00"],"maps":"Dönerstation Wuppertal, Berliner Pl. 15, 42277 Wuppertal"},{"slug":"imbiss-becker","name":"Imbiss Becker","trade":"imbiss","street":"Kleiner Werth 40","city":"42275 Wuppertal","tel":"0202 554128","tel2":"+49202554128","mobile":false,"hours":["12:00–22:00","geschlossen","12:00–22:00","12:00–22:00","12:00–22:00","12:00–22:00","12:00–22:00"],"maps":"Imbiss Becker, Kleiner Werth 40, 42275 Wuppertal"}], T={"friseur":{"kicker":"Friseursalon · Wuppertal","sub":"Schnitt, Farbe und Pflege — Ihr Friseursalon in Wuppertal.","title":"Leistungen","h2":"Rund ums Haar","items":["Damenhaarschnitt","Herrenhaarschnitt","Waschen & Föhnen","Coloration / Strähnen","Hochsteckfrisur"],"cta":"Termin anfragen"},"nagel":{"kicker":"Nagelstudio · Wuppertal","sub":"Maniküre, Modellage und Nail Art — gepflegte Nägel in Wuppertal.","title":"Leistungen","h2":"Alles für Ihre Nägel","items":["Maniküre","Gel-Modellage","Acryl-Modellage","Auffüllen (Refill)","Nail Art","Pediküre"],"cta":"Termin anfragen"},"maler":{"kicker":"Malerbetrieb · Wuppertal","sub":"Maler- und Renovierungsarbeiten in Wuppertal — sauber, pünktlich, zum Angebot.","title":"Leistungen","h2":"Was wir für Sie streichen","items":["Innenanstrich","Fassadenanstrich","Tapezieren","Türen & Heizkörper","Renovierung"],"cta":"Angebot anfragen"},"imbiss":{"kicker":"Imbiss · Wuppertal","sub":"Frisch zubereitet — zum Mitnehmen in Wuppertal.","title":"Speisen","h2":"Was es gibt","items":["Tagesangebote","Beilagen","Getränke","Zum Mitnehmen"],"cta":"Fragen Sie nach dem Tagesangebot"}};
+var MO=['Montag','Dienstag','Mittwoch','Donnerstag','Freitag','Samstag','Sonntag'];
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function maps(b){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(b.maps);}
+function render(b){
+  var t=T[b.trade], items='';
+  for(var i=0;i<t.items.length;i++){items+='<li><span>'+esc(t.items[i])+'</span><span class="price">'+(b.trade==='imbiss'?'auf Anfrage':'ab XX €')+'</span></li>';}
+  var h='';
+  if(b.hours){var today=new Date().getDay();for(var j=0;j<7;j++){h+='<div class="hrow'+(today===(j+1)%7?' today':'')+'"><span>'+MO[j]+'</span><span>'+esc(b.hours[j])+'</span></div>';}}
+  else{h='<p class="info">Öffnungszeiten auf Anfrage — bitte kurz anrufen.</p>';}
+  var wa=b.mobile?'<a class="btn" style="display:inline-block;margin-top:4px" href="https://wa.me/'+b.tel2.replace('+','')+'" target="_blank" rel="noopener">Per WhatsApp schreiben</a>':'';
+  return '<header class="hero"><div class="k">'+esc(t.kicker)+'</div><h1>'+esc(b.name)+'</h1>'+
+   '<p class="sub">'+esc(t.sub)+'<br>'+esc(b.street)+' · '+esc(b.city)+'</p>'+
+   '<div><a class="btn" href="tel:'+b.tel2+'">Jetzt anrufen</a></div></header>'+
+   '<section><div class="k">'+esc(t.title)+'</div><h2>'+esc(t.h2)+'</h2><ul class="prices">'+items+'</ul>'+
+   '<p class="info" style="margin-top:16px">Preise sind Platzhalter und werden vom Betrieb ergänzt.</p></section>'+
+   '<section><div class="k">Öffnungszeiten</div><h2>Wann wir da sind</h2>'+h+'</section>'+
+   '<section><div class="k">Kontakt</div><h2>'+esc(t.cta)+'</h2><div class="card">'+
+   '<p style="margin:0;color:#241a16;font-size:16px"><strong>'+esc(b.name)+'</strong><br>'+esc(b.street)+'<br>'+esc(b.city)+'</p>'+
+   '<p style="margin:14px 0"><a class="tel" href="tel:'+b.tel2+'">'+esc(b.tel)+'</a></p>'+wa+
+   '<p>'+(b.mobile?'Per WhatsApp schreiben oder anrufen.':'Einfach anrufen.')+' Persönliche Terminabsprache, nichts wird gespeichert.</p></div></section>'+
+   '<section><div class="k">Anfahrt</div><h2>Hier sind wir</h2><a class="map" href="'+maps(b)+'"><div style="font-size:32px">&#128205;</div><div class="big">'+esc(b.name)+'</div><div>'+esc(b.street)+' · '+esc(b.city)+'</div><div style="margin-top:12px;font-weight:700">In Google Maps öffnen →</div></a></section>'+
+   '<footer>'+esc(b.name)+' · '+esc(b.street)+' · '+esc(b.city)+' · '+esc(b.tel)+'<br>Impressum · Datenschutz — Platzhalter<br><span class="demo">Demo-Entwurf, erstellt auf Zuruf. Nicht die Website des Betriebs.</span></footer>'+
+   '<div class="bar"><a class="call" href="tel:'+b.tel2+'">&#128222; Anrufen</a><a class="book" href="#top">Nach oben</a></div>';
+}
+function index(){var h='<div class="index"><h2>Demo-Entwürfe Wuppertal</h2><p style="color:#6f5c50;font-family:Arial;margin:12px 0">'+D.length+' Seiten</p>';
+ for(var i=0;i<D.length;i++){h+='<a href="?b='+D[i].slug+'">'+esc(D[i].name)+' — '+esc(D[i].city)+'</a>';}
+ return h+'</div>';}
+function boot(){var q=new URLSearchParams(location.search).get('b');var b=null;
+ for(var i=0;i<D.length;i++){if(D[i].slug===q)b=D[i];}
+ if(!b){document.title='Demo-Entwürfe · Wuppertal';document.getElementById('app').innerHTML=index();return;}
+ document.title=b.name+' — '+b.city;document.getElementById('app').innerHTML=render(b);}
+boot();
+</script></body></html>
