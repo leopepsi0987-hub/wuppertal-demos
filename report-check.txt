@@ -1,9 +1,0 @@
-beauty-atelier-paulina-faber-velbert/index.html: mi=21 options=21 disclaimer=True bytes=536412
-beauty-dream-duesseldorf/index.html: mi=12 options=12 disclaimer=True bytes=409982
-beauty4nails/index.html: mi=7 options=7 disclaimer=True bytes=705740
-friseursalon-sara/index.html: mi=7 options=7 disclaimer=True bytes=29821
-kats-nail-corner/index.html: mi=6 options=6 disclaimer=True bytes=285938
-my-ly/index.html: mi=9 options=9 disclaimer=True bytes=469636
-queen-nails-lashes/index.html: mi=9 options=9 disclaimer=True bytes=664938
-solo-nagel-studio/index.html: mi=10 options=10 disclaimer=True bytes=473829
-studio-beauty-look-hagen/index.html: mi=7 options=7 disclaimer=True bytes=402686
